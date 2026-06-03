@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "PhotoRoulette",
+    "slug": "photoroulette",
+    "scheme": "photoroulette",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": false
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0A0A0F",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-status-bar",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "PhotoRoulette needs access to your photos to let you share them in the game.",
+          "cameraPermission": "PhotoRoulette needs your camera to take photos for the game."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Allow PhotoRoulette to access your photos.",
+          "savePhotosPermission": "Allow PhotoRoulette to save photos."
+        }
+      ]
+    ]
+  }
+}
